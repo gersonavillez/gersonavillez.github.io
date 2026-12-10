@@ -1,0 +1,19 @@
+{
+  "name": "gerson-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site oficial de Gerson Avillez (William Fontana), migrado do Jimdo para GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve",
+    "importar": "node scripts/importar-jimdo.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "cheerio": "^1.2.0"
+  },
+  "dependencies": {
+    "photoswipe": "^5.4.4"
+  }
+}

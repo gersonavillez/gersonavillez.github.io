@@ -1,0 +1,7 @@
+{#- Menu principal. A ordem e os títulos vêm de src/_data/navegacao.json -#}
+<div data-container="navigation"><div class="j-nav-variant-nested"><ul class="cc-nav-level-0 j-nav-level-0">
+{%- for item in navegacao %}
+{%- set atual = (item.url == page.url) %}
+<li class="jmd-nav__list-item-0{% if atual %} cc-nav-current j-nav-current jmd-nav__item--current{% endif %}"><a href="{{ item.url }}" data-link-title="{{ item.titulo }}"{% if atual %} class="cc-nav-current j-nav-current jmd-nav__link--current"{% endif %}>{{ item.titulo }}</a></li>
+{%- endfor %}
+</ul></div></div>

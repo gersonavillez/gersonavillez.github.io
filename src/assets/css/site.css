@@ -1,0 +1,14 @@
+/*
+ * Ajustes próprios, carregados depois do CSS do tema (src/assets/tema/).
+ * Cobrem coisas que no Jimdo eram feitas por JavaScript.
+ */
+
+/* Vídeos: o Jimdo redimensionava por script; aqui o CSS limita à largura disponível. */
+.cc-m-video-gutter {
+  max-width: 100%;
+}
+
+/* Legenda do lightbox sem texto não ocupa espaço. */
+.pswp__caption[hidden] {
+  display: none;
+}

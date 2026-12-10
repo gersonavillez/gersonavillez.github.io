@@ -1,0 +1,13 @@
+---
+layout: layouts/base.njk
+title: Sitemap
+permalink: /sitemap/
+bodyId: page-sitemap
+---
+<div class="j-static-page"><h1 class="n">Sitemap</h1>
+<ul class="sitemap">
+{%- for item in navegacao %}
+<li><a href="{{ item.url }}">{{ item.titulo }}</a></li>
+{%- endfor %}
+</ul><br/>
+</div>

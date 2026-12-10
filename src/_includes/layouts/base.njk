@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+{#-
+  Layout base: reproduz a estrutura HTML do tema do Jimdo, para que o CSS original
+  (src/assets/tema/) funcione igual. O conteúdo de cada página vem de src/paginas/.
+-#}
+<html lang="{{ site.lang }}">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <title>{{ title }}{{ site.sufixoTitulo }}</title>
+    {%- if description %}
+    <meta name="description" content="{{ description }}"/>
+    {%- endif %}
+    <meta name="robots" content="index, follow, archive"/>
+    <link rel="canonical" href="{{ urlAbsoluta }}"/>
+    <meta property="og:title" content="{{ title }}"/>
+    <meta property="og:url" content="{{ urlAbsoluta }}"/>
+    <meta property="og:type" content="website"/>
+    {%- if description %}
+    <meta property="og:description" content="{{ description }}"/>
+    {%- endif %}
+    <style>html,body{margin:0}.hidden{display:none}.n{padding:5px}#cc-website-title a {text-decoration: none}.cc-m-image-align-1{text-align:left}.cc-m-image-align-2{text-align:right}.cc-m-image-align-3{text-align:center}</style>
+    <link href="/assets/tema/layout.css" rel="stylesheet" type="text/css"/>
+    <link href="/assets/tema/web.css" rel="stylesheet"/>
+    <link href="/assets/tema/ownbgr.css" rel="stylesheet" type="text/css" media="all"/>
+    <link href="/assets/css/site.css" rel="stylesheet"/>
+</head>
+
+<body class="{{ site.classesBody }}{% if bodyClass %} {{ bodyClass }}{% endif %}"{% if bodyId %} id="{{ bodyId }}"{% endif %} data-email-autor="{{ site.emailAutor }}">
+
+<div id="cc-inner" class="cc-content-parent">
+<input type="checkbox" id="jtpl-navigation__checkbox" class="jtpl-navigation__checkbox"/><div class="jtpl-main cc-content-parent">
+
+  <div class="jtpl-background-area" background-area=""></div>
+
+  <div class="jtpl-section content-options cc-content-parent">
+
+    <div class="jtpl-section-main cc-content-parent">
+
+      <div class="jtpl-cart">
+      </div>
+
+      <label for="jtpl-navigation__checkbox" class="jtpl-navigation__label">
+        <span class="jtpl-navigation__borders border-options"></span>
+      </label>
+      <div class="jtpl-navigation navigation-colors">
+        <nav class="jtpl-navigation__inner">{% include "partials/navegacao.njk" %}</nav>
+      </div>
+
+      {% include "partials/cabecalho.njk" %}<div class="jtpl-content cc-content-parent">
+        <div id="content_area" data-container="content">{{ content | safe }}</div>
+      </div>
+
+    </div>
+  </div>
+
+  <section class="jtpl-section-aside sidebar-options"><div class="jtpl-sidebar sidebar">
+      {% include "partials/barra-lateral.njk" %}
+    </div>
+    {% include "partials/rodape.njk" %}
+  </section>
+</div>
+
+</div>
+<ul class="cc-FloatingButtonBarContainer cc-FloatingButtonBarContainer-right hidden">
+    <li class="cc-FloatingButtonBarContainer-button-scroll">
+        <a href="#" title="Voltar ao topo">
+            <span>Voltar ao topo</span>
+        </a>
+    </li>
+</ul>
+
+<script type="module" src="/assets/js/site.js"></script>
+</body>
+</html>
