@@ -4,8 +4,8 @@ import { EleventyHtmlBasePlugin } from "@11ty/eleventy";
  * Build do site com Eleventy.
  *
  * Variáveis de ambiente (preenchidas automaticamente no GitHub Actions):
- *   PATH_PREFIX  subpasta onde o site é publicado, ex.: "/gerson-website/" (padrão "/")
- *   SITE_URL     endereço público completo, ex.: "https://carloshallan.github.io/gerson-website"
+ *   PATH_PREFIX  subpasta onde o site é publicado, ex.: "/site/" (padrão "/")
+ *   SITE_URL     endereço público completo, ex.: "https://gersonavillez.github.io"
  *
  * Os links no HTML são escritos a partir da raiz ("/biografia/", "/assets/...") e o
  * EleventyHtmlBasePlugin acrescenta o PATH_PREFIX na saída. Assim o mesmo código funciona

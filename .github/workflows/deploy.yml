@@ -34,7 +34,7 @@ jobs:
       - name: Build (Eleventy)
         run: npm run build
         env:
-          # Ex.: "/gerson-website/" em carloshallan.github.io/gerson-website, ou "/" em gersonavillez.github.io
+          # Ex.: "/" em gersonavillez.github.io, ou "/site/" num repositório comum (dono.github.io/site)
           PATH_PREFIX: ${{ steps.pages.outputs.base_path }}/
           SITE_URL: ${{ steps.pages.outputs.base_url }}
 

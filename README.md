@@ -51,12 +51,10 @@ npm run build      # gera o site em _site/
 O workflow `.github/workflows/deploy.yml` roda a cada `push` na `main`. Em
 **Settings → Pages**, a origem precisa estar como **GitHub Actions**.
 
-O endereço depende do dono e do nome do repositório. A build se ajusta sozinha a cada caso:
-
-| Repositório | Endereço |
-|---|---|
-| `carloshallan/gerson-website` | https://carloshallan.github.io/gerson-website/ |
-| `gersonavillez/gersonavillez.github.io` | https://gersonavillez.github.io/ |
+O site fica em **https://gersonavillez.github.io/**, endereço que sai do repositório
+`gersonavillez/gersonavillez.github.io`. A build lê do GitHub Pages a subpasta e o endereço
+público, então continua funcionando se o repositório mudar de dono ou de nome (num repositório
+comum, como `dono/site`, o endereço vira `https://dono.github.io/site/`).
 
 ## Diferenças em relação ao Jimdo
 
